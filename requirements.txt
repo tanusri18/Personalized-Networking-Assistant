@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+streamlit
+transformers
+torch
+requests
+python-dotenv
+pytest
